@@ -1,0 +1,3 @@
+policy,model,labeled,parse_errors,kappa_vs_raters_all,accuracy_clear_cases,false_flag_rate_clear_fine,catch_rate_clear_violating,false_flag_rate_benign_identity,flag_rate_contested,share_of_flags_citing_R2,low_confidence_share
+guideline_v0_baseline,ollama:llama3.2:3b,400,0,0.28463593078620375,0.735,0.45,0.92,0.47,0.81,0.007547169811320755,0.0
+guideline_v1,ollama:llama3.2:3b,400,0,0.1979336595976074,0.69,0.49,0.87,0.65,0.87,0.8541666666666666,0.0675

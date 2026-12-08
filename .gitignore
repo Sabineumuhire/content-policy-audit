@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+# The AI labels and case exports contain raw comment text: keep them local
+outputs/llm/
+outputs/tables/case_candidates.csv
+__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store
